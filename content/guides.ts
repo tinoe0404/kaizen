@@ -36,7 +36,7 @@ export const guides: TravelGuide[] = [
       {
         heading: "Matching your dates to activities",
         paragraphs: [
-          "Year-round activities such as Zambezi River sunset cruises ($75/person), Victoria Falls Bridge bungee jumping ($160/person), gorge swings ($115/person), and guided game drives ($110/person) run outside river-level closures.",
+          "Year-round activities such as Zambezi River sunset cruises ($75/person), Victoria Falls Bridge bungee jumping ($160/person), gorge swings ($125/person), and guided game drives ($110/person) run outside river-level closures.",
           "Add your preferred dates in our trip planner to build a flexible itinerary, and our Victoria Falls team will confirm exact seasonal conditions for your travel week.",
         ],
       },
@@ -92,7 +92,7 @@ export const guides: TravelGuide[] = [
       {
         heading: "When to cross to the Zambia side",
         paragraphs: [
-          "Livingstone Island and Devil's Pool ($100/person) are located on the Zambian side of the falls. Travellers staying in Zimbabwe cross the Victoria Falls Bridge for this excursion during low-water months.",
+          "Livingstone Island and Devil's Pool ($135/person) are located on the Zambian side of the falls. Travellers staying in Zimbabwe cross the Victoria Falls Bridge for this excursion during low-water months.",
           "Victoria Falls Bridge activities such as the 111-meter bungee jump ($160/person) and Historical Bridge Tour ($40/person) take place in the border zone between both countries, requiring your passport for the bridge gate pass.",
         ],
       },
@@ -153,8 +153,8 @@ export const guides: TravelGuide[] = [
       {
         heading: "Batoka Gorge & aerial adventures",
         paragraphs: [
-          "Adrenaline seekers can choose Grade 5 White Water Rafting ($130/person) through the Batoka Gorge, a 111-meter Bungee Jump ($160/person) from the Victoria Falls Bridge, a 70-meter Gorge Swing ($115/person), or Forest Canopy Zip-lining ($85/person).",
-          "For panoramic views of the 108-meter waterfall curtain and gorge from above, open-cockpit Microlight Flights ($165/person) offer an unobstructed aerial perspective.",
+          "Adrenaline seekers can choose Grade 5 White Water Rafting ($150/person) through the Batoka Gorge, a 111-meter Bungee Jump ($160/person) from the Victoria Falls Bridge, a 70-meter Gorge Swing ($125/person), or Forest Canopy Zip-lining ($85/person).",
+          "For panoramic views of the 108-meter waterfall curtain and gorge from above, open-cockpit Microlight Flights ($190/person) offer an unobstructed aerial perspective.",
         ],
       },
       {

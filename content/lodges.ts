@@ -106,7 +106,7 @@ export const lodges: Offering[] = [
       "Exclusive luxury tented suites with private plunge pools and uninterrupted views of the Victoria Falls spray.",
     description:
       "Perched on a private concession within the Victoria Falls National Park, Elephant Camp offers just twelve luxury tented suites — each with a private plunge pool, indoor and outdoor shower, and a viewing deck overlooking the spray of Victoria Falls. The camp emphasises personalised service with dedicated butlers, private dining options, and guided walks with resident elephants. A tranquil retreat combining five-star comfort with an authentic bush setting, minutes from the falls.",
-    pricing: { unit: "per_person_per_night", amountUsd: 520 },
+    pricing: { unit: "per_person_per_night", amountUsd: 800 },
     photos: [
       {
         src: "/images/lodges/elephant-camp-1.jpg",
@@ -146,7 +146,7 @@ export const lodges: Offering[] = [
       "The only permanent lodge inside Chobe National Park, offering premium game viewing and all-inclusive packages.",
     description:
       "Chobe Game Lodge holds the distinction of being the only permanent safari lodge located within the boundaries of Chobe National Park. Its elevated position on the riverbank provides unmatched game viewing — elephants regularly pass through the grounds, and hippos can be heard from your room at night. The all-inclusive package covers game drives, boat safaris, all meals, premium drinks, laundry, and park fees. Spacious river-facing rooms feature private balconies, air conditioning, and elegant safari décor.",
-    pricing: { unit: "per_person_per_night", amountUsd: 480 },
+    pricing: { unit: "per_person_per_night", amountUsd: 750 },
     photos: [
       {
         src: "/images/lodges/chobe-game-lodge-1.jpg",
@@ -162,10 +162,10 @@ export const lodges: Offering[] = [
     category: "lodge",
     name: "Chobe Bush Lodge",
     summary:
-      "Affordable thatched-roof lodge on the outskirts of Kasane with pool, restaurant, and park transfers.",
+      "Modern thatched-roof lodge on the edge of Kasane with pool, boma restaurant, and Chobe park access.",
     description:
-      "A warm and welcoming bush lodge on the edge of Kasane, offering affordable access to Chobe National Park. The thatched-roof chalets are set among indigenous trees with views over the surrounding bush. Facilities include a swimming pool, open-air boma restaurant serving local and international cuisine, and a curio shop. Game drives and boat safaris are arranged directly from the lodge with reliable local operators. Ideal for budget-conscious travellers seeking a comfortable Chobe base.",
-    pricing: { unit: "per_person_per_night", amountUsd: 140 },
+      "A warm and welcoming bush lodge on the edge of Kasane, offering convenient access to Chobe National Park. The thatched-roof chalets are set among indigenous trees with views over the surrounding bush. Facilities include a swimming pool, open-air boma restaurant serving local and international cuisine, and a curio shop. Game drives and boat safaris are arranged directly from the lodge with reliable local operators. Ideal for travellers seeking a comfortable Chobe base.",
+    pricing: { unit: "per_person_per_night", amountUsd: 500 },
     photos: [
       {
         src: "/images/lodges/chobe-bush-lodge-1.jpg",
@@ -186,7 +186,7 @@ export const lodges: Offering[] = [
       "Desert lodge at the gates of Sossusvlei with panoramic dune views, stargazing deck, and sunrise excursions.",
     description:
       "Located at the entrance to the Namib-Naukluft National Park, Sossusvlei Lodge offers the closest accommodation to the iconic red dunes. Adobe-style rooms blend into the desert landscape, each with a private terrace overlooking the vast Namib plains. The lodge features a stargazing deck with a resident astronomer, an infinity pool that appears to merge with the desert horizon, and a restaurant serving Namibian game cuisine. Guided sunrise excursions to Dune 45 and Deadvlei depart directly from the lodge.",
-    pricing: { unit: "per_person_per_night", amountUsd: 320 },
+    pricing: { unit: "per_person_per_night", amountUsd: 240 },
     photos: [
       {
         src: "/images/lodges/sossusvlei-lodge-1.jpg",
@@ -205,7 +205,7 @@ export const lodges: Offering[] = [
       "Tented camp on the southern boundary of Etosha with a floodlit waterhole and guided park drives.",
     description:
       "Etosha Safari Camp offers canvas-and-wood chalets arranged around a central boma area on the southern approach to Etosha National Park. Each unit features an en-suite bathroom, ceiling fan, and private veranda. The camp's floodlit waterhole attracts jackals, honey badgers, and occasionally elephants after dark. Guided game drives depart daily into the park through the nearby Anderson Gate, targeting Etosha's famous waterholes where lion, rhino, and large herds of plains game congregate.",
-    pricing: { unit: "per_person_per_night", amountUsd: 180 },
+    pricing: { unit: "per_person_per_night", amountUsd: 130 },
     photos: [
       {
         src: "/images/lodges/etosha-safari-camp-1.jpg",
@@ -224,7 +224,7 @@ export const lodges: Offering[] = [
       "Historic hotel in the heart of Swakopmund with German colonial architecture, ocean views, and adventure concierge.",
     description:
       "Housed in a beautifully restored German colonial building in the centre of Swakopmund, this landmark hotel combines old-world charm with modern luxury. Rooms feature high ceilings, period furniture, and views over the Atlantic or the town's palm-lined avenues. An in-house adventure concierge can arrange sandboarding, quad biking, skydiving, dolphin cruises, and Skeleton Coast fly-in safaris. The hotel's restaurant serves fresh Atlantic seafood and Namibian game dishes paired with local wines.",
-    pricing: { unit: "per_person_per_night", amountUsd: 210 },
+    pricing: { unit: "per_person_per_night", amountUsd: 150 },
     photos: [
       {
         src: "/images/lodges/swakopmund-hotel-1.jpg",

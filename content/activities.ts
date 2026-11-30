@@ -30,7 +30,7 @@ export const activities: Offering[] = [
       "World-class Grade 5 white water rafting down the turbulent Batoka Gorge.",
     description:
       "Recognized globally as one of the premier white-water rafting adventures on earth. Navigate the turbulent churning rapids of the Batoka Gorge directly beneath Victoria Falls, accompanied by expert river guides and full safety equipment. Accessible from both the Zimbabwe and Zambia sides of the gorge, this excursion combines high-adrenaline rapids with dramatic basalt canyon scenery.",
-    pricing: { unit: "per_person", amountUsd: 130 },
+    pricing: { unit: "per_person", amountUsd: 150 },
     photos: [
       {
         src: "/images/activities/rafting-1.jpg",
@@ -106,7 +106,7 @@ export const activities: Offering[] = [
       "A thrilling 70-meter free-fall swing over the Batoka Gorge with 120-meter pendulum arc.",
     description:
       "Step off the edge of the Batoka Gorge and plunge 70 meters in free-fall before swinging in a massive 120-meter arc over the rapids below. Widely regarded as the highest commercial gorge swing in the world, it combines the rush of a bungee with the exhilaration of a giant pendulum. Available as a solo jump, tandem with a partner, or as a slide along the cable. Safety harnesses and professional guides ensure a secure but unforgettable experience.",
-    pricing: { unit: "per_person", amountUsd: 115 },
+    pricing: { unit: "per_person", amountUsd: 125 },
     photos: [
       {
         src: "/images/activities/gorge-swing-1.jpg",
@@ -144,7 +144,7 @@ export const activities: Offering[] = [
       "Swim at the very edge of Victoria Falls in a natural rock pool on Livingstone Island (Zambia side).",
     description:
       "One of the world's most exclusive natural swimming experiences, located on Livingstone Island on the Zambian side of Victoria Falls. Accessible only during low-water season (roughly August to January), Devil's Pool is a natural rock pool perched on the lip of the falls. Guided by trained lifeguards, you wade to the edge and peer over the 108-meter drop while the Zambezi cascades around you. The excursion includes a boat transfer to Livingstone Island and a guided tour of the island's history and geology. Guests staying on the Zimbabwe side in Victoria Falls require a passport and valid cross-border visa (such as the KAZA UniVisa) to cross via the Victoria Falls Bridge.",
-    pricing: { unit: "per_person", amountUsd: 100 },
+    pricing: { unit: "per_person", amountUsd: 135 },
     photos: [
       {
         src: "/images/activities/devils-pool-1.jpg",
@@ -163,7 +163,7 @@ export const activities: Offering[] = [
       "Open-cockpit microlight flight over Victoria Falls for an unobstructed aerial perspective.",
     description:
       "Experience the spray and roar of Victoria Falls from above in an open-cockpit microlight aircraft. Unlike helicopter tours, the microlight offers a completely unobstructed 360-degree view, bringing you closer to the falls, the gorges, and the surrounding wildlife. Flights range from 15 to 30 minutes and depart from a grass airstrip minutes from town. GoPro cameras are available for hire to capture the experience.",
-    pricing: { unit: "per_person", amountUsd: 165 },
+    pricing: { unit: "per_person", amountUsd: 190 },
     photos: [
       {
         src: "/images/activities/microlight-1.jpg",
@@ -395,7 +395,7 @@ export const activities: Offering[] = [
       "High-adrenaline sandboarding and quad biking across the towering dunes near Swakopmund.",
     description:
       "The massive coastal dunes near Swakopmund provide the perfect terrain for sandboarding — lying face-down on a specially waxed board and hurtling down near-vertical slopes at speeds of up to 80 km/h. Combine it with a quad biking excursion through the undulating dune fields for a full morning of desert adrenaline. All equipment, safety gear, and transfers from Swakopmund are provided. No prior experience required.",
-    pricing: { unit: "per_person", amountUsd: 110 },
+    pricing: { unit: "per_person", amountUsd: 75 },
     photos: [
       {
         src: "/images/activities/sandboarding-1.jpg",
@@ -433,7 +433,7 @@ export const activities: Offering[] = [
       "Tandem skydive over the Namib Desert and Atlantic coastline from 10,000 feet.",
     description:
       "Leap from a plane at 10,000 feet and free-fall for 35 seconds over the extraordinary landscape where the Namib Desert meets the Atlantic Ocean. The tandem skydive offers unmatched views of Swakopmund, the endless dune sea, and the deep blue coastline. After the free-fall, a 5-minute parachute canopy ride brings you gently down to a beach landing strip. Professional video and photo packages are available. One of Africa's most scenic skydiving locations.",
-    pricing: { unit: "per_person", amountUsd: 230 },
+    pricing: { unit: "per_person", amountUsd: 275 },
     photos: [
       {
         src: "/images/activities/swakopmund-skydiving-1.jpg",

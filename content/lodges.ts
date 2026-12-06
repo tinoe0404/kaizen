@@ -116,6 +116,25 @@ export const lodges: Offering[] = [
     destinationSlug: "victoria-falls",
     featured: true,
   },
+  {
+    id: "lodge-ekhaya-lodge",
+    slug: "ekhaya-lodge",
+    category: "lodge",
+    name: "Ekhaya Lodge",
+    summary:
+      "Rustic, welcoming bush lodge and safari camp nestled in mopane woodland between Victoria Falls town and the airport.",
+    description:
+      "Set on peaceful woodland grounds roughly 10 km from Victoria Falls town toward the airport, Ekhaya Lodge (also known as Ekhaya Safari Camp) offers relaxed, down-to-earth accommodation away from the bustle of town. Rustic thatched chalets, shaded garden spaces, and warm Zimbabwean hospitality make it a practical base for independent travellers, small groups, and overland guests exploring Victoria Falls and nearby wildlife reserves.",
+    pricing: { unit: "per_person_per_night", amountUsd: 65 },
+    photos: [
+      {
+        src: "/images/lodges/ekhaya-lodge-1.jpg",
+        alt: "Rustic thatched-roof stone-and-timber chalets at Ekhaya Lodge surrounded by mopane woodland",
+      },
+    ],
+    destinationSlug: "victoria-falls",
+    featured: false,
+  },
 
   // ── Chobe, Botswana accommodation ─────────────────────────────────
   {

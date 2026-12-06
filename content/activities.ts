@@ -249,6 +249,82 @@ export const activities: Offering[] = [
     destinationSlug: "victoria-falls",
     featured: true,
   },
+  {
+    id: "activity-quad-biking",
+    slug: "quad-biking",
+    category: "activity",
+    name: "Quad Biking",
+    summary:
+      "Guided off-road quad bike adventure along scenic bush trails and Zambezi viewpoints near Victoria Falls.",
+    description:
+      "Ride a powerful all-terrain quad bike along rugged bushveld trails, mopane woodland tracks, and dramatic gorge-rim viewpoints outside Victoria Falls. Led by experienced guides with full safety gear and a pre-ride briefing, this 1-hour excursion caters to both beginners and confident riders, with frequent sightings of impala, warthog, and bushbuck along the route.",
+    pricing: { unit: "per_person", amountUsd: 70 },
+    photos: [
+      {
+        src: "/images/activities/quad-biking-1.jpg",
+        alt: "Riders on quad bikes kicking up red dust along an acacia bush trail near Victoria Falls",
+      },
+    ],
+    destinationSlug: "victoria-falls",
+    featured: false,
+  },
+  {
+    id: "activity-electric-bike-tour",
+    slug: "electric-bike-tour",
+    category: "activity",
+    name: "Electric Bike Tour",
+    summary:
+      "Eco-friendly guided e-bike ride along the Zambezi River, Batoka Gorge viewpoints, and town landmarks.",
+    description:
+      "Explore Victoria Falls effortlessly on a pedal-assist electric mountain bike. Your guide leads a relaxed 2-hour route past the Zambezi River, historic Victoria Falls Bridge viewpoints, Big Tree, and scenic gorge trails with minimal effort in the tropical heat. Suitable for all fitness levels, with helmets, hydration, and local commentary included.",
+    pricing: { unit: "per_person", amountUsd: 55 },
+    photos: [
+      {
+        src: "/images/activities/electric-bike-tour-1.jpg",
+        alt: "Cyclists riding electric mountain bikes along a scenic trail overlooking the Zambezi River gorge",
+      },
+    ],
+    destinationSlug: "victoria-falls",
+    featured: false,
+  },
+  {
+    id: "activity-boma-dinner",
+    slug: "boma-dinner",
+    category: "activity",
+    name: "The Boma – Dinner & Drum Show",
+    summary:
+      "Iconic Victoria Falls cultural feast featuring a four-course Zimbabwean buffet, traditional dancing, and interactive drumming.",
+    description:
+      "An unmissable evening of Zimbabwean hospitality, cuisine, and rhythm at Victoria Falls Safari Lodge's renowned open-air boma. Feast on a four-course spread including traditional Zimbabwean dishes, flame-grilled game meats, and vegetarian options while enjoying live mbira music, traditional dancers, face painting, and an energetic interactive drumming show around the fire.",
+    pricing: { unit: "per_person", amountUsd: 75 },
+    photos: [
+      {
+        src: "/images/activities/boma-dinner-1.jpg",
+        alt: "Traditional drummers performing around a firepit at an open-air boma dinner in Victoria Falls",
+      },
+    ],
+    destinationSlug: "victoria-falls",
+    featured: true,
+  },
+  {
+    id: "activity-bush-dinner",
+    slug: "bush-dinner",
+    category: "activity",
+    name: "Victoria Falls Bush Dinner",
+    summary:
+      "Starlit open-air bush dinner around a crackling campfire in a private Victoria Falls wildlife concession.",
+    description:
+      "Dine beneath a canopy of acacia trees and southern stars at a lantern-lit table set deep in a private bush concession near Victoria Falls. Enjoy freshly prepared braai and three-course safari cuisine beside a roaring campfire, accompanied by the distant sounds of the African night and attentive bush hospitality. Ideal for couples, families, and private groups.",
+    pricing: { unit: "per_person", amountUsd: 95 },
+    photos: [
+      {
+        src: "/images/activities/bush-dinner-1.jpg",
+        alt: "Lantern-lit wooden dining table set beneath acacia trees beside a campfire at dusk",
+      },
+    ],
+    destinationSlug: "victoria-falls",
+    featured: false,
+  },
 
   // ── Chobe, Botswana activities ────────────────────────────────────
   {
